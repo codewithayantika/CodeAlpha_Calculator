@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NexCal | Scientific Calculator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="glow g1"></div><div class="glow g2"></div><main class="shell">
+<header><a class="logo" href="#"><b>∑</b> NEX<span>CAL</span></a><div class="status"><i></i> SCIENTIFIC MODE <button id="theme">◐</button></div></header>
+<section class="hero"><div><small>PRECISION MEETS POSSIBILITY</small><h1>Think beyond<br><em>the numbers.</em></h1><p>A scientific workspace for everyday calculations and complex expressions.</p></div><div class="math-art">∫ <span>π</span> √ ∞</div></section>
+<section class="layout"><article class="panel calc"><div class="calc-head"><div><small>WORKSPACE / 01</small><h2>Scientific calculator</h2></div><div class="angles"><button class="active" data-angle="DEG">DEG</button><button data-angle="RAD">RAD</button></div></div>
+<div class="screen"><div class="screen-meta"><span id="state">READY FOR INPUT</span><span id="memflag">MEM: EMPTY</span></div><div id="expression">0</div><div class="answer"><span>=</span><output id="result">0</output></div><div class="screen-foot"><span id="hint">Enter an expression to begin</span><span id="mode">FLOATING POINT</span></div></div>
+<div class="memory"><button id="mr">MR</button><button id="mplus">M+</button><button id="mminus">M−</button><button id="mc">MC</button><i></i><button id="ac">AC</button><button id="del">⌫</button></div>
+<div class="keys" id="keys">
+<button class="fn" data-v="sin(">sin</button><button class="fn" data-v="cos(">cos</button><button class="fn" data-v="tan(">tan</button><button class="fn" data-v="asin(">sin⁻¹</button><button class="fn" data-v="acos(">cos⁻¹</button><button class="fn" data-v="atan(">tan⁻¹</button>
+<button class="fn" data-v="sqrt(">√</button><button class="fn" data-v="cbrt(">∛</button><button class="fn" data-v="^2">x²</button><button class="fn" data-v="^">xʸ</button><button class="fn" data-v="^(-1)">x⁻¹</button><button class="fn" data-v="!">n!</button>
+<button class="fn" data-v="log(">log</button><button class="fn" data-v="ln(">ln</button><button class="fn" data-v="abs(">|x|</button><button class="fn" data-v="exp(">eˣ</button><button class="fn" data-v="("> ( </button><button class="fn" data-v=")"> ) </button>
+<button class="util" data-v="π">π</button><button class="util" data-v="e">e</button><button class="util" data-v="Ans">Ans</button><button class="util" data-v="%">%</button><button class="op" data-v="÷">÷</button><button class="op" data-v="×">×</button>
+<button class="num" data-v="7">7</button><button class="num" data-v="8">8</button><button class="num" data-v="9">9</button><button class="op" data-v="−">−</button><button class="num" data-v="4">4</button><button class="num" data-v="5">5</button>
+<button class="num" data-v="6">6</button><button class="op" data-v="+">+</button><button class="num" data-v="1">1</button><button class="num" data-v="2">2</button><button class="num" data-v="3">3</button><button class="num" data-v=".">.</button>
+<button class="num zero" data-v="0">0</button><button class="num" data-v="00">00</button><button class="equals" id="equals">CALCULATE ↵</button></div>
+<p class="keyboard">KEYBOARD READY <b>•</b> Enter = calculate <b>•</b> Esc = clear <b>•</b> Backspace = delete</p></article>
+<aside><section class="panel side"><small>QUICK REFERENCE / 02</small><h2>Math constants</h2>
+<button class="constant" data-v="π"><span><b>π</b><small>Pi · Circle constant</small></span><strong>3.14159…</strong></button>
+<button class="constant" data-v="e"><span><b>e</b><small>Euler's number</small></span><strong>2.71828…</strong></button>
+<button class="constant" data-v="Ans"><span><b>Ans</b><small>Previous answer</small></span><strong>Recall result</strong></button></section>
+<section class="panel side history"><div class="side-title"><div><small>SESSION LOG / 03</small><h2>Recent calculations</h2></div><button id="clearHistory">CLEAR</button></div><div id="history"><p class="empty">Your calculations will appear here.</p></div></section>
+<div class="note"><b>⌘ &nbsp; Built for curious minds</b><p>Trigonometry, logarithms, powers, roots, factorials and more.</p></div></aside></section>
+<footer><span>NEXCAL — SCIENTIFIC TOOLKIT</span><span>HTML · CSS · JAVASCRIPT</span></footer></main><script src="script.js"></script></body></html>
